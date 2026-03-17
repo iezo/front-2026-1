@@ -1,12 +1,79 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="pt-BR">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/javascript.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Aluno Online</title>
+    <link rel="stylesheet" href="./style.css" />
   </head>
   <body>
-    <script type="module" src="/src/main.js"></script>
+    <div class="layout">
+      <aside class="sidebar">
+        <header class="sidebar-header">
+          <h1>Aluno Online</h1>
+        </header>
+
+        <nav class="menu" aria-label="Menu principal">
+          <ul>
+            <li><a href="#">Início</a></li>
+            <li><a href="#">Disciplinas</a></li>
+            <li><a href="#">Notas</a></li>
+            <li><a href="#">Calendário</a></li>
+            <li><a href="#">Perfil</a></li>
+          </ul>
+        </nav>
+      </aside>
+
+      <main class="content">
+        <header class="topbar">
+          <div class="topbar-text">
+            <p class="greeting">Olá, estudante</p>
+            <h2>Bem-vindo ao seu painel acadêmico</h2>
+          </div>
+
+          <img
+            class="avatar"
+            src="https://via.placeholder.com/56"
+            alt="Avatar do usuário"
+          />
+        </header>
+
+        <section class="cards" aria-label="Conteúdo principal da dashboard">
+          <article class="card">
+            <header>
+              <h3>Mural de Avisos</h3>
+            </header>
+            <ul>
+              <li>Entrega do trabalho de Front-end até sexta-feira.</li>
+              <li>Prova de Algoritmos marcada para o dia 22.</li>
+              <li>Biblioteca com horário especial nesta semana.</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <header>
+              <h3>Calendário Acadêmico</h3>
+            </header>
+            <ul>
+              <li>18/03 - Aula prática de HTML e CSS</li>
+              <li>22/03 - Avaliação parcial</li>
+              <li>28/03 - Prazo final para requerimentos</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <header>
+              <h3>Minhas Disciplinas</h3>
+            </header>
+            <ul>
+              <li>Desenvolvimento Web</li>
+              <li>Banco de Dados</li>
+              <li>Lógica de Programação</li>
+              <li>Engenharia de Software</li>
+            </ul>
+          </article>
+        </section>
+      </main>
+    </div>
   </body>
 </html>

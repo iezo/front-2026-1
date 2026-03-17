@@ -1,0 +1,138 @@
+:root {
+    --cor-fundo: #e9e9e9;
+    --cor-texto: #303030;
+    --cor-branca: #ffffff;
+    --cor-borda: #d2d2d2;
+    --cor-destaque: #dcdcdc;
+  }
+  
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  body {
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 400;
+    line-height: 1.5;
+    background-color: var(--cor-fundo);
+    color: var(--cor-texto);
+  }
+  
+  img {
+    max-width: 100%;
+    display: block;
+  }
+  
+  ul {
+    list-style-position: inside;
+  }
+  
+  a {
+    text-decoration: none;
+    color: var(--cor-texto);
+  }
+  
+  .layout {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+  }
+  
+  .sidebar {
+    background-color: var(--cor-branca);
+    border-bottom: 1px solid var(--cor-borda);
+    padding: 1.5rem;
+  }
+  
+  .sidebar-header {
+    margin-bottom: 1.5rem;
+  }
+  
+  .sidebar-header h1 {
+    font-size: 1.8rem;
+  }
+  
+  .menu ul {
+    list-style: none;
+  }
+  
+  .menu li + li {
+    margin-top: 0.75rem;
+  }
+  
+  .menu a {
+    display: inline-block;
+    padding: 0.25rem 0;
+  }
+  
+  .content {
+    flex: 1;
+    padding: 1.5rem;
+  }
+  
+  .topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+  }
+  
+  .greeting {
+    font-size: 0.95rem;
+    margin-bottom: 0.25rem;
+  }
+  
+  .topbar h2 {
+    font-size: 1.25rem;
+  }
+  
+  .avatar {
+    width: 56px;
+    height: 56px;
+    border-radius: 50%;
+  }
+  
+  .cards {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+  
+  .card {
+    background-color: var(--cor-branca);
+    border: 1px solid var(--cor-borda);
+    border-radius: 12px;
+    padding: 1rem;
+  }
+  
+  .card h3 {
+    margin-bottom: 0.75rem;
+  }
+  
+  .card ul li + li {
+    margin-top: 0.5rem;
+  }
+  
+  @media (min-width: 768px) {
+    .layout {
+      flex-direction: row;
+    }
+  
+    .sidebar {
+      width: 260px;
+      min-height: 100vh;
+      border-right: 1px solid var(--cor-borda);
+      border-bottom: none;
+    }
+  
+    .content {
+      flex: 1;
+    }
+  
+    .cards {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
